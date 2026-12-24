@@ -4,14 +4,14 @@ Source for [imshivam24.github.io](https://imshivam24.github.io): research, publi
 
 ## Contents
 
-| Path | What it holds |
-| --- | --- |
-| `_pages/` | About, CV redirect, Research, Presentations, Teaching, Gallery, Publications |
-| `_bibliography/papers.bib` | Publications (BibTeX, rendered by jekyll-scholar) |
-| `_news/` | Announcements shown on the home page |
-| `_projects/` | Research project cards |
-| `assets/pdf/` | Current CV |
-| `assets/img/` | Photos, figures, and gallery images |
+| Path                       | What it holds                                                                |
+| -------------------------- | ---------------------------------------------------------------------------- |
+| `_pages/`                  | About, CV redirect, Research, Presentations, Teaching, Gallery, Publications |
+| `_bibliography/papers.bib` | Publications (BibTeX, rendered by jekyll-scholar)                            |
+| `_news/`                   | Announcements shown on the home page                                         |
+| `_projects/`               | Research project cards                                                       |
+| `assets/pdf/`              | Current CV                                                                   |
+| `assets/img/`              | Photos, figures, and gallery images                                          |
 
 ## Run locally
 
